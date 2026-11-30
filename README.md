@@ -1,6 +1,6 @@
 # solar-pv-analysis
 ## Source
-Generated with Gemini: [View chat](https://share.gemini.google/bXVYZluBesdY)
+Dashboard generated using gemini: [View chat](https://share.gemini.google/bXVYZluBesdY)
 ## Live App
 [Open the app](https://shreya6797m-bit-k95wiztbr5appsmx9hekacw.streamlit.app)
 ## Files
