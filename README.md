@@ -6,3 +6,5 @@ Generated with Gemini: [View chat](https://share.gemini.google/bXVYZluBesdY)
 ## Files
 - app.py: Streamlit dashboard
 - analysis.py: analysis code from Colab
+## Dashboard
+[Open SolarCast dashboard](https://shreya6797m-bit.github.io/solar-pv-analysis/)
